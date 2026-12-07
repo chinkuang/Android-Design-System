@@ -65,6 +65,7 @@ Android-Design-System/
 - [STATE_MANAGEMENT.md](./03-compose-architecture/STATE_MANAGEMENT.md) — UDF 单向数据流、`collectAsStateWithLifecycle()`、状态化事件与副作用治理
 - [RESPONSIVE_UI.md](./03-compose-architecture/RESPONSIVE_UI.md) — `currentWindowAdaptiveInfo()`、`NavigationSuiteScaffold`、多窗格与 `WindowInsets`
 - [ACCESSIBILITY_TESTING.md](./03-compose-architecture/ACCESSIBILITY_TESTING.md) — Semantics 落地、`createComposeRule` 无障碍测试与截图回归矩阵
+- [LEGACY_MIGRATION_AND_OEM_PLAYBOOK.md](./03-compose-architecture/LEGACY_MIGRATION_AND_OEM_PLAYBOOK.md) — 老项目 Compose 渐进迁移、原生 View 融合、国产 ROM Force Dark 防护与材质收敛实战手册
 - [examples/DesignTokens.kt](./03-compose-architecture/examples/DesignTokens.kt) & [examples/AppTheme.kt](./03-compose-architecture/examples/AppTheme.kt) — Kotlin Theme & Tokens 参考实现骨架
 
 ### 4. `04-ai-workflow/`（AI 跨工具执行工作流）
@@ -124,7 +125,7 @@ alwaysApply: false
 ```
 
 ### 4. Antigravity
-- 可直接在对话或全局/工作区规则中声明：*“涉及 Android UI 设计、审查与 Compose 编码时，先读取 `D:\antigravity\Android-Design-System\04-ai-workflow\AI_INSTRUCTIONS.md` 并严格按 8 阶段流程执行。”*
+- 可直接在对话或全局/工作区规则中声明：*“涉及 Android UI 设计、审查与 Compose 编码时，先读取 `<path-to-Android-Design-System>/04-ai-workflow/AI_INSTRUCTIONS.md` 并严格按 8 阶段流程执行。”*
 
 ---
 
@@ -149,3 +150,27 @@ alwaysApply: false
 ```powershell
 powershell -ExecutionPolicy Bypass -File scripts/verify_design_system.ps1
 ```
+
+---
+
+## 六、参考来源、致谢与声明
+
+本体系仅作为 Android UI/UX 规范文档与 AI 工程协作标准，严格注明以下外部权威资料与开源项目参考，以尊重原作者与版权方权益：
+
+1. **Google Material Design 3 & Android Developers（Google LLC）**
+   - 参考入口：[Material Design 3](https://m3.material.io/)、[Android Developers Design & Compose](https://developer.android.com/design)
+   - 说明：本体系的核心视觉角色、排版字阶、表面容器阶梯、自适应布局、Compose 架构规范与无障碍硬约束（`P0`/`P2`）均依据上述官方文档整理，相关规范与商标权益归 Google LLC 所有。
+2. **Design Tokens Community Group (DTCG)**
+   - 参考入口：[Design Tokens Community Group](https://www.designtokens.org/)
+   - 说明：`TOKENS.json` 与 `PROJECT_TOKENS.json` 遵循 DTCG 2025.10 稳定版格式规范与 `{alias}` 引用语义。
+3. **Apple Human Interface Guidelines (Apple Inc.)**
+   - 参考入口：[Apple HIG](https://developer.apple.com/design/human-interface-guidelines/)
+   - 说明：仅提取跨平台通用设计理念与细节工艺（视觉层级、留白克制、容错反馈等）作为 `P3` 层审美参考，不照搬 iOS/macOS 专属控件、手势与交互规范；相关商标与版权归 Apple Inc. 所有。
+4. **`dickwu/apple-design-skill`**
+   - 开源仓库：[dickwu/apple-design-skill](https://github.com/dickwu/apple-design-skill)
+   - 致谢与边界说明：本项目 AI 审查工作流（4 步审查法、五维度框架、问题严重程度分级、三要素报告结构与 AI 审查纪律）深受该开源项目工程方法论启发并致以诚挚感谢。本仓库已按 Android 与 Material Design 3 语境对其进行了独立重写与全量本地化适配（具体吸收与剔除清单详见 [APPLE_SKILL_MAPPING.md](./references/APPLE_SKILL_MAPPING.md)），**不包含该项目的任何原始源码，亦不构成外部运行时依赖**。
+5. **`rdev/liquid-glass-react`**
+   - 开源仓库：[rdev/liquid-glass-react](https://github.com/rdev/liquid-glass-react)
+   - 说明：[LEGACY_MIGRATION_AND_OEM_PLAYBOOK.md](./03-compose-architecture/LEGACY_MIGRATION_AND_OEM_PLAYBOOK.md) 第 4 节关于“特定项目显式登记 `P1` 例外时玻璃材质折射边与磨砂可读性权衡”的工程总结，曾参考开源社区与该项目在光学分层对比度方面的思路，未引入任何第三方代码。
+6. **独立与非隶属声明**
+   - 本仓库为个人/团队整理的独立 Android 设计体系与 AI 协作工程标准，与 Google LLC、Apple Inc. 及上述开源项目作者无任何官方隶属、合作或背书关系。如任何条目存在引用标注遗漏或版权/归属异议，欢迎通过 GitHub Issue 告知，我们将在第一时间补充或修正。

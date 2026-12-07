@@ -49,6 +49,7 @@
 5. **AI 模板味与冗余装饰**：无意义的分割线横贯全屏、重复卡片嵌套、空洞渐变大数字装饰。
 6. **英文大小写与文案失范**：同一屏混用 Title Case 与 Sentence case，或按钮出现“提交/确定”等模糊词。
 7. **深浅色表面塌陷**：深色模式下卡片与底板融成一片失去分组边界，或亮色下分割线过重。
+8. **第三方 ROM 强制暗色反色异常**：国产定制系统（如 Flyme、MIUI）开启系统夜间模式后，是否将亮色滑块指示器、图标或状态胶囊误反转为黑块/低对比不可读状态（防护方案见 [LEGACY_MIGRATION_AND_OEM_PLAYBOOK.md](../03-compose-architecture/LEGACY_MIGRATION_AND_OEM_PLAYBOOK.md)）。
 
 ### 3.2 截图**不能**单独替代代码验证的 4 类硬指标（防虚假通过红线）
 1. **精确触控热区（`48dp × 48dp`）**：图标看着小不代表热区小，看着够大也不代表点击边界没写歪——必须通过代码 `Modifier` 或 Semantics 测试 `assertHeightIsAtLeast(48.dp)` 核实。

@@ -10,3 +10,6 @@ desktop.ini
 *.log
 *.tmp
 *.bak
+
+# Local Sandbox Test Apps
+playground/

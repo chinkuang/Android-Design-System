@@ -86,7 +86,7 @@ Add-CheckResult -Name '2. Kotlin Examples Parity & Syntax' `
     -Detail ("rolesMissing=$($missingRoles.Count), shapes=$shapesOk, dims=$dimsOk, motion=$motionOk, balance=$($dtBal -and $atBal)")
 
 # 3. Markdown Local Relative Links Check
-$allFiles = Get-ChildItem -Path $root -Recurse -File | Where-Object { $_.FullName -notmatch '\\\.git\\' }
+$allFiles = Get-ChildItem -Path $root -Recurse -File | Where-Object { $_.FullName -notmatch '\\(\.git|playground)\\' }
 $mdFiles = $allFiles | Where-Object { $_.Extension -eq '.md' }
 $linkCount = 0
 $brokenLinks = New-Object System.Collections.Generic.List[string]
