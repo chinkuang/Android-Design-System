@@ -1,0 +1,111 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "$extensions": {
+    "projectOverride": {
+      "extends": "../02-android-design-system/TOKENS.json",
+      "priority": "P1",
+      "projectName": "__REPLACE_WITH_PROJECT_NAME__",
+      "dynamicColorEnabled": true,
+      "instructions": "仅覆盖本项目需要定制的 Token；未列出项自动继承 ../02-android-design-system/TOKENS.json。所有色值必须经对比度校验（正文 >= 4.5:1，边框与图标 >= 3.0:1）。"
+    }
+  },
+  "reference": {
+    "fontFamily": {
+      "brand": {
+        "$value": "__REPLACE_WITH_BRAND_FONT_OR_KEEP_SYSTEM_SANS__",
+        "$type": "fontFamily",
+        "$description": "覆盖 TOKENS.json 中的品牌标题字体族 [PROJECT-CUSTOM]"
+      }
+    }
+  },
+  "semantic": {
+    "color": {
+      "light": {
+        "primary": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目浅色主强调色 [PROJECT-CUSTOM]" },
+        "onPrimary": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目浅色 onPrimary（对比度 >= 4.5:1）[PROJECT-CUSTOM]" },
+        "primaryContainer": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目浅色 primaryContainer [PROJECT-CUSTOM]" },
+        "onPrimaryContainer": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目浅色 onPrimaryContainer（对比度 >= 4.5:1）[PROJECT-CUSTOM]" },
+        "secondary": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目浅色次强调色 [PROJECT-CUSTOM]" },
+        "onSecondary": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目浅色 onSecondary [PROJECT-CUSTOM]" },
+        "secondaryContainer": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目浅色 secondaryContainer [PROJECT-CUSTOM]" },
+        "onSecondaryContainer": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目浅色 onSecondaryContainer [PROJECT-CUSTOM]" },
+        "tertiary": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目浅色第三强调色 [PROJECT-CUSTOM]" },
+        "onTertiary": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目浅色 onTertiary [PROJECT-CUSTOM]" },
+        "tertiaryContainer": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目浅色 tertiaryContainer [PROJECT-CUSTOM]" },
+        "onTertiaryContainer": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目浅色 onTertiaryContainer [PROJECT-CUSTOM]" },
+        "error": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目浅色 error [PROJECT-CUSTOM]" },
+        "onError": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目浅色 onError [PROJECT-CUSTOM]" },
+        "errorContainer": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目浅色 errorContainer [PROJECT-CUSTOM]" },
+        "onErrorContainer": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目浅色 onErrorContainer [PROJECT-CUSTOM]" },
+        "surface": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目浅色 surface [PROJECT-CUSTOM]" },
+        "onSurface": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目浅色 onSurface [PROJECT-CUSTOM]" },
+        "surfaceDim": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目浅色 surfaceDim [PROJECT-CUSTOM]" },
+        "surfaceBright": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目浅色 surfaceBright [PROJECT-CUSTOM]" },
+        "surfaceContainerLowest": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目浅色 surfaceContainerLowest [PROJECT-CUSTOM]" },
+        "surfaceContainerLow": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目浅色 surfaceContainerLow [PROJECT-CUSTOM]" },
+        "surfaceContainer": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目浅色 surfaceContainer [PROJECT-CUSTOM]" },
+        "surfaceContainerHigh": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目浅色 surfaceContainerHigh [PROJECT-CUSTOM]" },
+        "surfaceContainerHighest": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目浅色 surfaceContainerHighest [PROJECT-CUSTOM]" },
+        "onSurfaceVariant": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目浅色 onSurfaceVariant [PROJECT-CUSTOM]" },
+        "outline": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目浅色 outline [PROJECT-CUSTOM]" },
+        "outlineVariant": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目浅色 outlineVariant [PROJECT-CUSTOM]" },
+        "scrim": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目浅色 scrim [PROJECT-CUSTOM]" },
+        "inverseSurface": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目浅色 inverseSurface [PROJECT-CUSTOM]" },
+        "inverseOnSurface": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目浅色 inverseOnSurface [PROJECT-CUSTOM]" },
+        "inversePrimary": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目浅色 inversePrimary [PROJECT-CUSTOM]" }
+      },
+      "dark": {
+        "primary": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目深色主强调色 [PROJECT-CUSTOM]" },
+        "onPrimary": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目深色 onPrimary [PROJECT-CUSTOM]" },
+        "primaryContainer": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目深色 primaryContainer [PROJECT-CUSTOM]" },
+        "onPrimaryContainer": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目深色 onPrimaryContainer [PROJECT-CUSTOM]" },
+        "secondary": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目深色 secondary [PROJECT-CUSTOM]" },
+        "onSecondary": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目深色 onSecondary [PROJECT-CUSTOM]" },
+        "secondaryContainer": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目深色 secondaryContainer [PROJECT-CUSTOM]" },
+        "onSecondaryContainer": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目深色 onSecondaryContainer [PROJECT-CUSTOM]" },
+        "tertiary": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目深色 tertiary [PROJECT-CUSTOM]" },
+        "onTertiary": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目深色 onTertiary [PROJECT-CUSTOM]" },
+        "tertiaryContainer": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目深色 tertiaryContainer [PROJECT-CUSTOM]" },
+        "onTertiaryContainer": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目深色 onTertiaryContainer [PROJECT-CUSTOM]" },
+        "error": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目深色 error [PROJECT-CUSTOM]" },
+        "onError": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目深色 onError [PROJECT-CUSTOM]" },
+        "errorContainer": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目深色 errorContainer [PROJECT-CUSTOM]" },
+        "onErrorContainer": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目深色 onErrorContainer [PROJECT-CUSTOM]" },
+        "surface": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目深色 surface [PROJECT-CUSTOM]" },
+        "onSurface": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目深色 onSurface [PROJECT-CUSTOM]" },
+        "surfaceDim": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目深色 surfaceDim [PROJECT-CUSTOM]" },
+        "surfaceBright": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目深色 surfaceBright [PROJECT-CUSTOM]" },
+        "surfaceContainerLowest": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目深色 surfaceContainerLowest [PROJECT-CUSTOM]" },
+        "surfaceContainerLow": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目深色 surfaceContainerLow [PROJECT-CUSTOM]" },
+        "surfaceContainer": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目深色 surfaceContainer [PROJECT-CUSTOM]" },
+        "surfaceContainerHigh": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目深色 surfaceContainerHigh [PROJECT-CUSTOM]" },
+        "surfaceContainerHighest": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目深色 surfaceContainerHighest [PROJECT-CUSTOM]" },
+        "onSurfaceVariant": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目深色 onSurfaceVariant [PROJECT-CUSTOM]" },
+        "outline": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目深色 outline [PROJECT-CUSTOM]" },
+        "outlineVariant": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目深色 outlineVariant [PROJECT-CUSTOM]" },
+        "scrim": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目深色 scrim [PROJECT-CUSTOM]" },
+        "inverseSurface": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目深色 inverseSurface [PROJECT-CUSTOM]" },
+        "inverseOnSurface": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目深色 inverseOnSurface [PROJECT-CUSTOM]" },
+        "inversePrimary": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目深色 inversePrimary [PROJECT-CUSTOM]" }
+      },
+      "status": {
+        "success": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目成功状态强调色 [PROJECT-CUSTOM]" },
+        "onSuccess": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目 onSuccess [PROJECT-CUSTOM]" },
+        "successContainer": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目 successContainer [PROJECT-CUSTOM]" },
+        "warning": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目警告状态强调色 [PROJECT-CUSTOM]" },
+        "onWarning": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目 onWarning [PROJECT-CUSTOM]" },
+        "warningContainer": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目 warningContainer [PROJECT-CUSTOM]" },
+        "info": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目信息状态强调色 [PROJECT-CUSTOM]" },
+        "onInfo": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目 onInfo [PROJECT-CUSTOM]" },
+        "infoContainer": { "$value": "__REPLACE_WITH_PROJECT_HEX__", "$type": "color", "$description": "项目 infoContainer [PROJECT-CUSTOM]" }
+      }
+    },
+    "shape": {
+      "cardDefault": {
+        "$value": "12dp",
+        "$type": "dimension",
+        "$description": "默认继承 M3 Medium 12dp；若项目需 P1 覆写，按 4dp 网格修改并同步登记 BRAND_IDENTITY.md [PROJECT-CUSTOM]"
+      }
+    }
+  }
+}
